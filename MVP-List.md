@@ -4,9 +4,11 @@ AllJourneys is a clone of AllTrails, a website that allows users to find hiking 
 ### 1. Hosting on Heroku (0.5 days)
 
 ### 2. Landing Page and User Authentication (2 days)
+* Users can search for parks and trails
 * Users can register/signin/signout
 * Users can demo site without needing to create an account
 * Users can save/review trails when they are logged in
+* Users can access Github repo and and my personal links (Website, Linkedin, AngelList)
 
 ### 3. Trails (2.5 days)
 * Users can see a map of the trail
