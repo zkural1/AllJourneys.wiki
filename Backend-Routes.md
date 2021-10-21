@@ -16,5 +16,7 @@
 * `GET /api/parks/:id` - return park information for park page
 
 ### `reviews`
+*
 
 ### `photos`
+*
