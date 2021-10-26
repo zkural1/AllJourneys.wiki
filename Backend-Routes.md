@@ -21,7 +21,8 @@
 * `GET /api/parks/:id` - return park information for park page
 
 ### `reviews`
-* `GET /api/users/:userId/reviews` - return reviews
+* `GET /api/users/:userId/reviews` - return a user's reviews
+* `GET /api/hikes/:hike_id/reviews` - returns a hike's reviews
 * `POST /api/reviews` - create a review
 * `PATCH /api/reviews/:id` - edit a existing review
 * `DELETE /api/reviews/:id` - delete a existing review
