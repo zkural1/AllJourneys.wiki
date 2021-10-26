@@ -27,7 +27,7 @@ The following routes will be defined in the `App` Component and will be rendered
 * `/members/:id`
     * `ProfileComponent`
 * `/members/:id/reviews`
-    * `ReviewIndex`
+    * `ReviewFeed`
         * `ReviewItem`
 * `/my/profile/edit`
     * `ProfileForm`
