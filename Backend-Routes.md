@@ -14,13 +14,19 @@
 * `DELETE /api/session` - logs user out
 
 ### `trails`
+* `GET /api/trails` - returns filtered trails
 * `GET /api/trails/:id` - return trail information for trail page
 
 ### `parks`
 * `GET /api/parks/:id` - return park information for park page
 
 ### `reviews`
-*
+* `GET /api/users/:userId/reviews` - return reviews
+* `POST /api/reviews` - create a review
+* `PATCH /api/reviews/:id` - edit a existing review
+* `DELETE /api/reviews/:id` - delete a existing review
+
 
 ### `photos`
-*
+* `GET /api/users/:userId/photos` - return user's photos
+* `POST /api/photos` - post photos
