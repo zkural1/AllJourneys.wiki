@@ -29,5 +29,6 @@
 
 
 ### `photos`
-* `GET /api/users/:userId/photos` - return user's photos
+* `GET /api/users/:userId/photos` - returns a user's photos
+* `GET /api/hikes/:hike_id/photos` - returns a hike's photo
 * `POST /api/photos` - post photos
