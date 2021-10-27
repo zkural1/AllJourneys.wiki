@@ -1,6 +1,6 @@
 ## Database Schema
 
-## users
+## `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 
-## trails
+## `trails`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
@@ -36,7 +36,7 @@
 * index on `park_id`
 
 
-## parks
+## `parks`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
@@ -48,7 +48,7 @@
 | `updated_at`  | datetime  | not null              |
 * index on `name`
 
-## reviews
+## `reviews`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
