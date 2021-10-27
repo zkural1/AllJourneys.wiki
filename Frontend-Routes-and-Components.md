@@ -15,7 +15,7 @@ The following routes will be defined in the `App` Component and will be rendered
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/parks/park_name`
+* `/parks/:parkName`
     * `ParkComponent`
     * `TrailIndex`
         * `TrailIndexItem`
