@@ -21,14 +21,12 @@
 * `GET /api/parks/:id` - return park information for park page
 
 ### `reviews`
-* `GET /api/users/:userId/reviews` - return a user's reviews
-* `GET /api/hikes/:hike_id/reviews` - returns a hike's reviews
+* `GET /api/reviews` - returns reviews
 * `POST /api/reviews` - create a review
 * `PATCH /api/reviews/:id` - edit a existing review
 * `DELETE /api/reviews/:id` - delete a existing review
 
 
 ### `photos`
-* `GET /api/users/:userId/photos` - returns a user's photos
-* `GET /api/hikes/:hike_id/photos` - returns a hike's photo
+* `GET /api/photos` - returns photos
 * `POST /api/photos` - post photos
