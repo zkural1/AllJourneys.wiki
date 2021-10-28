@@ -9,12 +9,21 @@
 
 The following routes will be defined in the `App` Component and will be rendered as the `[Main Component]` seen above.
 
-* `/`
-    * `Homepage`
+## If Not Logged In:
 * `/login`
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+
+## If Logged In:
+* `/my/profile/edit`
+    * `ProfileForm`
+* `/my/reviews/:id/edit`
+    * `ReviewForm`
+
+## Either Logged In or Logged Out:
+* `/`
+    * `Homepage`
 * `/parks/:parkName`
     * `ParkComponent`
     * `TrailIndex`
@@ -29,7 +38,3 @@ The following routes will be defined in the `App` Component and will be rendered
 * `/members/:id/reviews`
     * `ReviewFeed`
         * `ReviewItem`
-* `/my/profile/edit`
-    * `ProfileForm`
-* `/my/reviews/:id/edit`
-    * `ReviewForm`
