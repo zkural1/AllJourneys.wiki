@@ -23,7 +23,7 @@
 | `name`           | string    | not null, indexed              |
 | `summary`        | text      | not null                       |
 | `description`    | text      |                                |
-| `length`         | integer   | not null                       |
+| `length`         | float     | not null                       |
 | `elevation_gain` | integer   | not null                       |
 | `difficulty`     | string    | not null                       |
 | `route_type`     | string    | not null                       |
