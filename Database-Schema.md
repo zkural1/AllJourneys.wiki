@@ -27,7 +27,6 @@
 | `elevation_gain` | integer   | not null                       |
 | `difficulty`     | string    | not null                       |
 | `route_type`     | string    | not null                       |
-| `location`       | string    | not null                       |
 | `lng`            | float     | not null                       |
 | `lat`            | float     | not null                       |
 | `park_id`        | integer   | not null, indexed, foreign key |
