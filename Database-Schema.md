@@ -29,6 +29,7 @@
 | `route_type`     | string    | not null                       |
 | `lng`            | float     | not null                       |
 | `lat`            | float     | not null                       |
+| `time`           | string    | not null,                      |
 | `park_id`        | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
