@@ -67,7 +67,7 @@
 * index on `trail_id`
 * `trail_id` reference `trails` table
 
-## photos
+## `photos`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
