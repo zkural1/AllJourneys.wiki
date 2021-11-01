@@ -55,18 +55,19 @@
             1: {
                 id: 1,
                 name: "Barker Dam Nature Trail",
-                description: "Barker Dam Nature Trail is a 1.3 mile heavily trafficked loop trail located near Joshua Tree, California that features beautiful wild flowers and is good for all skill levels. The trail is primarily used for hiking, walking, and nature trips and is accessible year-round.",
+                summary: "Barker Dam Nature Trail is a 1.3 mile heavily trafficked loop trail located near Joshua Tree, California that features beautiful wild flowers and is good for all skill levels. The trail is primarily used for hiking, walking, and nature trips and is accessible year-round.",
                 difficulty: "easy",
                 distance: 1.3,
                 routeType: "loop",
                 parkId: 1,
                 lng: 34.02517056446297, 
-                lat: -116.1421382455961
+                lat: -116.1421382455961,
+                elevation_gain: 62
             },
             2: {
                 id: 2,
                 name: "East Temple Saddle Trail",
-                description: "East Temple Saddle Trail is a 2.7 mile moderately trafficked loop trail located near Springdale, Utah that features beautiful wild flowers and is rated as difficult. The trail is primarily used for hiking and is best used from March until October.",
+                summary: "East Temple Saddle Trail is a 2.7 mile moderately trafficked loop trail located near Springdale, Utah that features beautiful wild flowers and is rated as difficult. The trail is primarily used for hiking and is best used from March until October.",
                 difficulty: "hard",
                 distance: 2.7,
                 routeType: "loop",
@@ -77,7 +78,7 @@
             3: {
                 id: 3,
                 name: "Angels Landing Trail",
-                description: "Angels Landing Trail is a 4.4 mile heavily trafficked out and back trail located near Springdale, Utah that features a river and is rated as difficult. The trail is primarily used for hiking and nature trips and is best used from February until October.",
+                summary: "Angels Landing Trail is a 4.4 mile heavily trafficked out and back trail located near Springdale, Utah that features a river and is rated as difficult. The trail is primarily used for hiking and nature trips and is best used from February until October.",
                 difficulty: "hard",
                 distance: 4.4,
                 routeType: "out and back",
@@ -88,7 +89,7 @@
             4: {
                 id: 4,
                 name: "Emerald Lake Trail",
-                description: "Emerald Lake Trail is a 3.2 mile heavily trafficked out and back trail located near Estes Park, Colorado that features a lake and is rated as moderate. The trail is primarily used for hiking and snowshoeing and is best used from June until October.",
+                summary: "Emerald Lake Trail is a 3.2 mile heavily trafficked out and back trail located near Estes Park, Colorado that features a lake and is rated as moderate. The trail is primarily used for hiking and snowshoeing and is best used from June until October.",
                 difficulty: "moderate",
                 distance: 3.2,
                 routeType: "out and back",
@@ -99,7 +100,7 @@
             5: {
                 id: 5,
                 name: "Dream Lake Trail",
-                description: "Dream Lake Trail is a 2 mile heavily trafficked out and back trail located near Estes Park, Colorado that features a lake and is good for all skill levels. The trail is primarily used for hiking and snowshoeing and is best used from April until November.",
+                summary: "Dream Lake Trail is a 2 mile heavily trafficked out and back trail located near Estes Park, Colorado that features a lake and is good for all skill levels. The trail is primarily used for hiking and snowshoeing and is best used from April until November.",
                 difficulty: "easy",
                 distance: 2.0,
                 routeType: "out and back",
